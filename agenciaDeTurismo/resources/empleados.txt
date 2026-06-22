@@ -1,0 +1,3 @@
+Mateo Lagos,15.335.226-5,lagos.m@gmail.com,923412784,Lo Moreno ,3023,Santiago,Metropolitana,Guia turistico,10
+Ignacio Carvacho,18.558.334-7,c.ignacio@gmail.com,982758967,Los Aromos,1430,La Serena,Region de Coquimbo,Asesor de viajes,5
+Nataly Gutierrez,19.998.376-2,nataly.g@gmail.com,967480376,Adela Martinez,1390,Santiago,Metropolitana,Encargado de reservas,3
